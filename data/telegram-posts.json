@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-11-30T13:31:17.633Z",
+  "updatedAt": "2026-12-01T20:57:00.549Z",
   "source": "https://t.me/s/cybershelf",
   "posts": [
     {
-      "title": "🚀 🚨 هشدار امنیتی — بدافزار اندرویدی جدید ۱۸۲ بانک را هدف قرار داد پژوهشگران ام",
-      "excerpt": "🚀 🚨 هشدار امنیتی — بدافزار اندرویدی جدید ۱۸۲ بانک را هدف قرار داد پژوهشگران امنیت سایبری از کشف یک بدافزار بانکی و رمزارز اندرویدی به نام Godfather Tech خبر دادند. این بدافزار بر",
-      "url": "https://t.me/cybershelf/1910",
-      "imageUrl": "assets/images/telegram/cybershelf-1910.jpg",
-      "publishedAt": "2026-11-30T12:01:05+00:00"
+      "title": "🚀 🚨 هشدار امنیتی — کشف آسیب‌پذیری ۱۸ ساله UEFI توسط هوش مصنوعی مدل‌های هوش مصن",
+      "excerpt": "🚀 🚨 هشدار امنیتی — کشف آسیب‌پذیری ۱۸ ساله UEFI توسط هوش مصنوعی مدل‌های هوش مصنوعی شرکت‌های Google و Anthropic یک نقص بحرانی ۱۸ ساله را در کد بوت شبکه EDK II کشف کردند. این آسیب‌پ",
+      "url": "https://t.me/cybershelf/1967",
+      "imageUrl": "assets/images/telegram/cybershelf-1967.jpg",
+      "publishedAt": "2026-12-01T20:01:06+00:00"
     },
     {
-      "title": "🚀 🔥 ریپوی ترند GitHub — ابزار OpenVINO برای استنتاج هوش مصنوعی پروژه OpenVINO ",
-      "excerpt": "🚀 🔥 ریپوی ترند GitHub — ابزار OpenVINO برای استنتاج هوش مصنوعی پروژه OpenVINO یک ابزار متن‌باز برای بهینه‌سازی و استقرار مدل‌های استنتاج هوش مصنوعی است که با زبان C++ نوشته شده ا",
-      "url": "https://t.me/cybershelf/1909",
+      "title": "🚀 🚨 هشدار امنیتی — آسیب‌پذیری Docker Sandboxes و سرقت کلیدهای API یک آسیب‌پذیر",
+      "excerpt": "🚀 🚨 هشدار امنیتی — آسیب‌پذیری Docker Sandboxes و سرقت کلیدهای API یک آسیب‌پذیری در Docker Sandboxes به بسته‌های ابزار هوش مصنوعی اجازه می‌دهد تا کلیدهای API توسعه‌دهندگان را سرقت",
+      "url": "https://t.me/cybershelf/1966",
+      "imageUrl": "assets/images/telegram/cybershelf-1966.jpg",
+      "publishedAt": "2026-12-01T20:01:04+00:00"
+    },
+    {
+      "title": "🚀 🔥 ریپوی ترند GitHub — راهنمای تطابق با اپ‌استور و گوگل‌پلی پروژه mjmirza/app",
+      "excerpt": "🚀 🔥 ریپوی ترند GitHub — راهنمای تطابق با اپ‌استور و گوگل‌پلی پروژه mjmirza/app-store-compliance یک راهنمای متن‌باز و ابزار پیش‌ارسال است که به جلوگیری از رد شدن برنامه‌ها در App ",
+      "url": "https://t.me/cybershelf/1965",
       "imageUrl": "//telegram.org/img/emoji/40/F09F9A80.png",
-      "publishedAt": "2026-11-30T11:01:02+00:00"
+      "publishedAt": "2026-12-01T19:01:13+00:00"
     },
     {
-      "title": "🚀 🔥 ریپوی ترند GitHub — مخزن رسمی NGINX این مخزن، ریپازیتوری رسمی منبع‌باز NGI",
-      "excerpt": "🚀 🔥 ریپوی ترند GitHub — مخزن رسمی NGINX این مخزن، ریپازیتوری رسمی منبع‌باز NGINX است که با زبان C توسعه داده شده است. این پروژه توانسته است توجه توسعه‌دهندگان را جلب کند و در روز",
-      "url": "https://t.me/cybershelf/1908",
+      "title": "🚀 🔥 ریپوی ترند GitHub — کتابخانه Stitch Skills برای ایجنت‌های کدنویسی پروژه go",
+      "excerpt": "🚀 🔥 ریپوی ترند GitHub — کتابخانه Stitch Skills برای ایجنت‌های کدنویسی پروژه google-labs-code/stitch-skills کتابخانه‌ای از مهارت‌های ایجنت است که برای کار با سرور Stitch MCP طراحی",
+      "url": "https://t.me/cybershelf/1964",
       "imageUrl": "//telegram.org/img/emoji/40/F09F9A80.png",
-      "publishedAt": "2026-11-30T11:01:00+00:00"
+      "publishedAt": "2026-12-01T19:01:09+00:00"
     },
     {
-      "title": "🚀 💻 خبر برنامه‌نویسی — انتشار نسخه Next.js 16.4 با تبدیل Cache Components به پ",
-      "excerpt": "🚀 💻 خبر برنامه‌نویسی — انتشار نسخه Next.js 16.4 با تبدیل Cache Components به پیش‌فرض پیشنهادی نسخه جدید Next.js 16.4 استفاده از Cache Components را به عنوان پیش‌فرض برای تمامی بر",
-      "url": "https://t.me/cybershelf/1907",
-      "imageUrl": "assets/images/telegram/cybershelf-1907.jpg",
-      "publishedAt": "2026-11-30T09:01:14+00:00"
+      "title": "🚀 ⚡ خبر تکنولوژی — انتصاب سرپرست جدید سازمان غذا و دارو با رویکردهای جنجالی راب",
+      "excerpt": "🚀 ⚡ خبر تکنولوژی — انتصاب سرپرست جدید سازمان غذا و دارو با رویکردهای جنجالی رابرت اف کندی جونیور اعلام کرد که Sara Brenner به عنوان سرپرست موقت سازمان غذا و دارو (FDA) منصوب خواهد",
+      "url": "https://t.me/cybershelf/1963",
+      "imageUrl": "assets/images/telegram/cybershelf-1963.jpg",
+      "publishedAt": "2026-12-01T18:01:06+00:00"
     },
     {
-      "title": "🚀 💻 خبر برنامه‌نویسی — افزودن حلقه بهینه‌سازی به Microsoft Foundry برای عامل‌ه",
-      "excerpt": "🚀 💻 خبر برنامه‌نویسی — افزودن حلقه بهینه‌سازی به Microsoft Foundry برای عامل‌های تولیدی شرکت Microsoft قابلیت بهبود مستمر را به پلتفرم Microsoft Foundry اضافه کرده است. این ویژگی",
-      "url": "https://t.me/cybershelf/1906",
-      "imageUrl": "assets/images/telegram/cybershelf-1906.jpg",
-      "publishedAt": "2026-11-30T09:01:11+00:00"
-    },
-    {
-      "title": "🚀 🚨 هشدار امنیتی — آسیب‌پذیری بحرانی در Erlang/OTP یک آسیب‌پذیری امنیتی بحرانی",
-      "excerpt": "🚀 🚨 هشدار امنیتی — آسیب‌پذیری بحرانی در Erlang/OTP یک آسیب‌پذیری امنیتی بحرانی با شناسه CVE-2026-124286 و امتیاز CVSS 9.1 در پیاده‌سازی کلاینت TLS در Erlang/OTP کشف شده است. این ",
-      "url": "https://t.me/cybershelf/1905",
-      "imageUrl": "assets/images/telegram/cybershelf-1905.jpg",
-      "publishedAt": "2026-11-30T08:01:18+00:00"
+      "title": "🚀 ⚡ خبر تکنولوژی — بررسی احتمال بازخواست دولت ترامپ به دلیل رویکرد در قبال علم ",
+      "excerpt": "🚀 ⚡ خبر تکنولوژی — بررسی احتمال بازخواست دولت ترامپ به دلیل رویکرد در قبال علم رسانه Ars درباره احتمال حسابرسی و بازخواست از دولت دونالد ترامپ به دلیل سیاست‌های ضد علم او گفتگو کر",
+      "url": "https://t.me/cybershelf/1962",
+      "imageUrl": "assets/images/telegram/cybershelf-1962.jpg",
+      "publishedAt": "2026-12-01T18:01:04+00:00"
     }
   ]
 }
