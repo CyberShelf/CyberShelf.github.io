@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-12-17T09:43:23.810Z",
+  "updatedAt": "2026-12-18T09:29:45.619Z",
   "source": "https://t.me/s/cybershelf",
   "posts": [
     {
-      "title": "🚀 💻 خبر برنامه‌نویسی — مهاجرت افزایشی به Rust با ابزار Rust Anything ابزار متن",
-      "excerpt": "🚀 💻 خبر برنامه‌نویسی — مهاجرت افزایشی به Rust با ابزار Rust Anything ابزار متن‌باز Rust Anything به عنوان یک چارچوب و سرور MCP به عامل‌های برنامه‌نویسی کمک می‌کند تا کدها را به ز",
-      "url": "https://t.me/cybershelf/2490",
-      "imageUrl": "assets/images/telegram/cybershelf-2490.jpg",
-      "publishedAt": "2026-12-17T09:01:01+00:00"
+      "title": "🚀 🚨 هشدار امنیتی — هشدار SonicWall درباره بهره‌برداری از آسیب‌پذیری SMA 1000 ش",
+      "excerpt": "🚀 🚨 هشدار امنیتی — هشدار SonicWall درباره بهره‌برداری از آسیب‌پذیری SMA 1000 شرکت SonicWall اصلاحیه‌های امنیتی مهمی را برای رفع یک آسیب‌پذیری بحران‌ساز در تجهیزات SMA 1000 Series",
+      "url": "https://t.me/cybershelf/2533",
+      "imageUrl": "assets/images/telegram/cybershelf-2533.jpg",
+      "publishedAt": "2026-12-18T08:01:07+00:00"
     },
     {
-      "title": "🚀 🚨 هشدار امنیتی — هشدار Drupal درباره آسیب‌پذیری بحرانی و در حال بهره‌برداری ",
-      "excerpt": "🚀 🚨 هشدار امنیتی — هشدار Drupal درباره آسیب‌پذیری بحرانی و در حال بهره‌برداری JSON:API با قابلیت افشای داده‌های محدود تیم امنیتی Drupal اعلام کرد که مهاجمان در حال سوءاستفاده از ",
-      "url": "https://t.me/cybershelf/2489",
-      "imageUrl": "assets/images/telegram/cybershelf-2489.jpg",
-      "publishedAt": "2026-12-17T08:01:05+00:00"
+      "title": "🚀 🚨 هشدار امنیتی — چهار آسیب‌پذیری بحران‌ساز در محصولات VMware شرکت Broadcom ب",
+      "excerpt": "🚀 🚨 هشدار امنیتی — چهار آسیب‌پذیری بحران‌ساز در محصولات VMware شرکت Broadcom به‌روزرسانی‌های امنیتی جدیدی را برای رفع ۱۳ آسیب‌پذیری در محصولات VMware ESX و vCenter منتشر کرده است",
+      "url": "https://t.me/cybershelf/2532",
+      "imageUrl": "assets/images/telegram/cybershelf-2532.jpg",
+      "publishedAt": "2026-12-18T08:01:05+00:00"
     },
     {
-      "title": "🚀 🚨 هشدار امنیتی — سوءاستفاده مهاجمان از آسیب‌پذیری بحرانی FortiWeb برای ایجاد",
-      "excerpt": "🚀 🚨 هشدار امنیتی — سوءاستفاده مهاجمان از آسیب‌پذیری بحرانی FortiWeb برای ایجاد بک‌دورهای مقاوم در برابر پچ یک آسیب‌پذیری امنیتی بحرانی در Fortinet FortiWeb که اخیراً پچ شده، به ط",
-      "url": "https://t.me/cybershelf/2488",
-      "imageUrl": "assets/images/telegram/cybershelf-2488.jpg",
-      "publishedAt": "2026-12-17T08:01:03+00:00"
-    },
-    {
-      "title": "🚀 🔥 ریپوی ترند GitHub — BitterSecurity/Decepticon Autonomous Hacking Agent for",
-      "excerpt": "🚀 🔥 ریپوی ترند GitHub — BitterSecurity/Decepticon Autonomous Hacking Agent for Red Team زبان اصلی: Python. رشد امروز: 2,614 ستاره. 🧩 زبان: Python ⭐ ستاره امروز: 2,614 📰 منبع: G",
-      "url": "https://t.me/cybershelf/2487",
+      "title": "🚀 🔥 ریپوی ترند GitHub — فریم‌ورک وب Fiber برای Go پروژه Fiber یک فریم‌ورک وب س",
+      "excerpt": "🚀 🔥 ریپوی ترند GitHub — فریم‌ورک وب Fiber برای Go پروژه Fiber یک فریم‌ورک وب سریع با الهام از Express است که با زبان Go نوشته شده است. این ابزار با کسب ۳۸۵ ستاره در روز، محبوبیت ",
+      "url": "https://t.me/cybershelf/2531",
       "imageUrl": "//telegram.org/img/emoji/40/F09F9A80.png",
-      "publishedAt": "2026-12-17T07:01:01+00:00"
+      "publishedAt": "2026-12-18T07:01:04+00:00"
     },
     {
-      "title": "🚀 🔥 ریپوی ترند GitHub — mattpocock/skills Skills for Real Engineers. Straight ",
-      "excerpt": "🚀 🔥 ریپوی ترند GitHub — mattpocock/skills Skills for Real Engineers. Straight from my .agents directory. زبان اصلی: Shell. رشد امروز: 1,313 ستاره. 🧩 زبان: Shell ⭐ ستاره امروز: 1",
-      "url": "https://t.me/cybershelf/2486",
+      "title": "🚀 🔥 ریپوی ترند GitHub — کلاینت چت rusty-teams برای Microsoft Teams پروژه rusty",
+      "excerpt": "🚀 🔥 ریپوی ترند GitHub — کلاینت چت rusty-teams برای Microsoft Teams پروژه rusty-teams یک کلاینت بومی و سریع برای Microsoft Teams است که با استفاده از زبان Rust توسعه داده شده است.",
+      "url": "https://t.me/cybershelf/2530",
       "imageUrl": "//telegram.org/img/emoji/40/F09F9A80.png",
-      "publishedAt": "2026-12-17T07:01:00+00:00"
+      "publishedAt": "2026-12-18T07:01:02+00:00"
     },
     {
-      "title": "🚀 🔥 ریپوی ترند GitHub — بهترین روش‌های کدنویسی با Claude Code مخزن claude-code",
-      "excerpt": "🚀 🔥 ریپوی ترند GitHub — بهترین روش‌های کدنویسی با Claude Code مخزن claude-code-best-practice راهنمایی برای گذار از کدنویسی شهودی به مهندسی ایجنتیک است. این پروژه بر پایه زبان HTM",
-      "url": "https://t.me/cybershelf/2485",
+      "title": "🚀 🚨 هشدار امنیتی — آسیب‌پذیری بحرانی در Node.js 26 یک آسیب‌پذیری بحرانی در تاب",
+      "excerpt": "🚀 🚨 هشدار امنیتی — آسیب‌پذیری بحرانی در Node.js 26 یک آسیب‌پذیری بحرانی در تابع JSON.parse در نسخه 26 از Node.js کشف شده است که به مهاجمان احراز هویت نشده اجازه می‌دهد اپلیکیشن ر",
+      "url": "https://t.me/cybershelf/2529",
+      "imageUrl": "assets/images/telegram/cybershelf-2529.jpg",
+      "publishedAt": "2026-12-18T04:01:03+00:00"
+    },
+    {
+      "title": "🚀 🔥 ریپوی ترند GitHub — google-gemini/gemini-skills Skills for the Gemini API,",
+      "excerpt": "🚀 🔥 ریپوی ترند GitHub — google-gemini/gemini-skills Skills for the Gemini API, SDK and model/agent interactions زبان اصلی: Python. رشد امروز: 265 ستاره. 🧩 زبان: Python ⭐ ستاره ا",
+      "url": "https://t.me/cybershelf/2528",
       "imageUrl": "//telegram.org/img/emoji/40/F09F9A80.png",
-      "publishedAt": "2026-12-17T03:01:02+00:00"
+      "publishedAt": "2026-12-18T03:01:01+00:00"
     }
   ]
 }
