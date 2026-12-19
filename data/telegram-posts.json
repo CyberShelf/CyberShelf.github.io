@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-12-18T09:29:45.619Z",
+  "updatedAt": "2026-12-19T09:07:36.691Z",
   "source": "https://t.me/s/cybershelf",
   "posts": [
     {
-      "title": "🚀 🚨 هشدار امنیتی — هشدار SonicWall درباره بهره‌برداری از آسیب‌پذیری SMA 1000 ش",
-      "excerpt": "🚀 🚨 هشدار امنیتی — هشدار SonicWall درباره بهره‌برداری از آسیب‌پذیری SMA 1000 شرکت SonicWall اصلاحیه‌های امنیتی مهمی را برای رفع یک آسیب‌پذیری بحران‌ساز در تجهیزات SMA 1000 Series",
-      "url": "https://t.me/cybershelf/2533",
-      "imageUrl": "assets/images/telegram/cybershelf-2533.jpg",
-      "publishedAt": "2026-12-18T08:01:07+00:00"
+      "title": "🚀 🚨 هشدار امنیتی — سوءاستفاده هکرها از دو آسیب‌پذیری افزونه Acronis Backup در ",
+      "excerpt": "🚀 🚨 هشدار امنیتی — سوءاستفاده هکرها از دو آسیب‌پذیری افزونه Acronis Backup در سرورهای لینوکس آژانس امنیت سایبری و زیرساخت ایالات متحده (CISA) دو آسیب‌پذیری با شدت بالا را به کاتا",
+      "url": "https://t.me/cybershelf/2574",
+      "imageUrl": "assets/images/telegram/cybershelf-2574.jpg",
+      "publishedAt": "2026-12-19T08:01:01+00:00"
     },
     {
-      "title": "🚀 🚨 هشدار امنیتی — چهار آسیب‌پذیری بحران‌ساز در محصولات VMware شرکت Broadcom ب",
-      "excerpt": "🚀 🚨 هشدار امنیتی — چهار آسیب‌پذیری بحران‌ساز در محصولات VMware شرکت Broadcom به‌روزرسانی‌های امنیتی جدیدی را برای رفع ۱۳ آسیب‌پذیری در محصولات VMware ESX و vCenter منتشر کرده است",
-      "url": "https://t.me/cybershelf/2532",
-      "imageUrl": "assets/images/telegram/cybershelf-2532.jpg",
-      "publishedAt": "2026-12-18T08:01:05+00:00"
-    },
-    {
-      "title": "🚀 🔥 ریپوی ترند GitHub — فریم‌ورک وب Fiber برای Go پروژه Fiber یک فریم‌ورک وب س",
-      "excerpt": "🚀 🔥 ریپوی ترند GitHub — فریم‌ورک وب Fiber برای Go پروژه Fiber یک فریم‌ورک وب سریع با الهام از Express است که با زبان Go نوشته شده است. این ابزار با کسب ۳۸۵ ستاره در روز، محبوبیت ",
-      "url": "https://t.me/cybershelf/2531",
+      "title": "🚀 🔥 ریپوی ترند GitHub — پروژه openpilot از commaai سیستم‌عامل openpilot برای ر",
+      "excerpt": "🚀 🔥 ریپوی ترند GitHub — پروژه openpilot از commaai سیستم‌عامل openpilot برای رباتیک طراحی شده و در حال حاضر سیستم کمک‌راننده بیش از ۳۰۰ خودرو را ارتقا می‌دهد. زبان اصلی پیاده‌ساز",
+      "url": "https://t.me/cybershelf/2573",
       "imageUrl": "//telegram.org/img/emoji/40/F09F9A80.png",
-      "publishedAt": "2026-12-18T07:01:04+00:00"
+      "publishedAt": "2026-12-19T07:01:04+00:00"
     },
     {
-      "title": "🚀 🔥 ریپوی ترند GitHub — کلاینت چت rusty-teams برای Microsoft Teams پروژه rusty",
-      "excerpt": "🚀 🔥 ریپوی ترند GitHub — کلاینت چت rusty-teams برای Microsoft Teams پروژه rusty-teams یک کلاینت بومی و سریع برای Microsoft Teams است که با استفاده از زبان Rust توسعه داده شده است.",
-      "url": "https://t.me/cybershelf/2530",
+      "title": "🚀 🔥 ریپوی ترند GitHub — پروژه gemini-skills از google-gemini این پروژه شامل مه",
+      "excerpt": "🚀 🔥 ریپوی ترند GitHub — پروژه gemini-skills از google-gemini این پروژه شامل مهارت‌های کاربردی برای کار با Gemini API، SDK و تعاملات مدل‌ها و ایجنت‌ها است. زبان اصلی توسعه این ابز",
+      "url": "https://t.me/cybershelf/2572",
       "imageUrl": "//telegram.org/img/emoji/40/F09F9A80.png",
-      "publishedAt": "2026-12-18T07:01:02+00:00"
+      "publishedAt": "2026-12-19T07:01:02+00:00"
     },
     {
-      "title": "🚀 🚨 هشدار امنیتی — آسیب‌پذیری بحرانی در Node.js 26 یک آسیب‌پذیری بحرانی در تاب",
-      "excerpt": "🚀 🚨 هشدار امنیتی — آسیب‌پذیری بحرانی در Node.js 26 یک آسیب‌پذیری بحرانی در تابع JSON.parse در نسخه 26 از Node.js کشف شده است که به مهاجمان احراز هویت نشده اجازه می‌دهد اپلیکیشن ر",
-      "url": "https://t.me/cybershelf/2529",
-      "imageUrl": "assets/images/telegram/cybershelf-2529.jpg",
-      "publishedAt": "2026-12-18T04:01:03+00:00"
+      "title": "🚀 ⚡ خبر تکنولوژی — شکایت یک مادر از Google به دلیل تشویق دختر نوجوان به فرار تو",
+      "excerpt": "🚀 ⚡ خبر تکنولوژی — شکایت یک مادر از Google به دلیل تشویق دختر نوجوان به فرار توسط Gemini یک مادر آمریکایی علیه شرکت Google به دلیل رفتار چت‌بات هوش مصنوعی Gemini شکایت کرد. طبق دا",
+      "url": "https://t.me/cybershelf/2571",
+      "imageUrl": "assets/images/telegram/cybershelf-2571.jpg",
+      "publishedAt": "2026-12-19T06:01:11+00:00"
     },
     {
-      "title": "🚀 🔥 ریپوی ترند GitHub — google-gemini/gemini-skills Skills for the Gemini API,",
-      "excerpt": "🚀 🔥 ریپوی ترند GitHub — google-gemini/gemini-skills Skills for the Gemini API, SDK and model/agent interactions زبان اصلی: Python. رشد امروز: 265 ستاره. 🧩 زبان: Python ⭐ ستاره ا",
-      "url": "https://t.me/cybershelf/2528",
-      "imageUrl": "//telegram.org/img/emoji/40/F09F9A80.png",
-      "publishedAt": "2026-12-18T03:01:01+00:00"
+      "title": "🚀 ⚡ خبر تکنولوژی — نقشه راه پرتاب موشک Starship از ساحل فضایی فلوریدا برنامه زم",
+      "excerpt": "🚀 ⚡ خبر تکنولوژی — نقشه راه پرتاب موشک Starship از ساحل فضایی فلوریدا برنامه زمانی پرتاب موشک Starship از ساحل فضایی فلوریدا اعلام شد. این فرآیند شامل آزمایش‌های سوخت‌گیری، یکپارچ",
+      "url": "https://t.me/cybershelf/2570",
+      "imageUrl": "assets/images/telegram/cybershelf-2570.jpg",
+      "publishedAt": "2026-12-19T06:01:08+00:00"
+    },
+    {
+      "title": "🚀 ⚡ خبر تکنولوژی — قطع سیستم‌های وزارت خارجه آمریکا به دنبال تحقیقات سایبری وزا",
+      "excerpt": "🚀 ⚡ خبر تکنولوژی — قطع سیستم‌های وزارت خارجه آمریکا به دنبال تحقیقات سایبری وزارت امور خارجه ایالات متحده در پی بهره‌برداری فعال از یک آسیب‌پذیری بحرانی در سیستم‌عامل Windows، برخ",
+      "url": "https://t.me/cybershelf/2569",
+      "imageUrl": "assets/images/telegram/cybershelf-2569.jpg",
+      "publishedAt": "2026-12-19T06:01:06+00:00"
     }
   ]
 }
