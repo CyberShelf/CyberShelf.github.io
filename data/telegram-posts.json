@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-12-24T10:15:15.020Z",
+  "updatedAt": "2026-12-25T10:24:34.075Z",
   "source": "https://t.me/s/cybershelf",
   "posts": [
     {
-      "title": "🚀 🚨 هشدار امنیتی — هشدار مایکروسافت درباره نقص امنیتی اصلاح نشده SMB در ویندوز",
-      "excerpt": "🚀 🚨 هشدار امنیتی — هشدار مایکروسافت درباره نقص امنیتی اصلاح نشده SMB در ویندوز مایکروسافت درباره یک آسیب‌پذیری اصلاح نشده در امضای SMB در Windows 11 و Windows Server هشدار داد. ا",
-      "url": "https://t.me/cybershelf/2730",
-      "imageUrl": "assets/images/telegram/cybershelf-2730.jpg",
-      "publishedAt": "2026-12-24T08:01:08+00:00"
+      "title": "🚀 💻 خبر برنامه‌نویسی — نسخه ۱.۱ کتابخانه Hardwood با قابلیت نویسنده موازی منتش",
+      "excerpt": "🚀 💻 خبر برنامه‌نویسی — نسخه ۱.۱ کتابخانه Hardwood با قابلیت نویسنده موازی منتشر شد کتابخانه Hardwood 1.1 برای Apache Parquet علاوه بر خواندن، امکان نوشتن چندنخه‌ای را به حافظه مح",
+      "url": "https://t.me/cybershelf/2760",
+      "imageUrl": "assets/images/telegram/cybershelf-2760.jpg",
+      "publishedAt": "2026-12-25T09:01:01+00:00"
     },
     {
-      "title": "🚀 🚨 هشدار امنیتی — سوءاستفاده مهاجمان از آسیب‌پذیری‌های روز صفرم Quantum CatDV",
-      "excerpt": "🚀 🚨 هشدار امنیتی — سوءاستفاده مهاجمان از آسیب‌پذیری‌های روز صفرم Quantum CatDV آژانس امنیت سایبری و زیرساخت ایالات متحده (CISA) چهار آسیب‌پذیری را به کاتالوگ آسیب‌پذیری‌های شناخت",
-      "url": "https://t.me/cybershelf/2729",
-      "imageUrl": "assets/images/telegram/cybershelf-2729.jpg",
-      "publishedAt": "2026-12-24T08:01:06+00:00"
+      "title": "🚀 🚨 هشدار امنیتی — iOS Certificate Flaw Could Let Nearby Attackers Force iPhon",
+      "excerpt": "🚀 🚨 هشدار امنیتی — iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap A certificate flaw in iOS let a nearby attacker pose as an iPh",
+      "url": "https://t.me/cybershelf/2759",
+      "imageUrl": "assets/images/telegram/cybershelf-2759.jpg",
+      "publishedAt": "2026-12-25T08:01:04+00:00"
     },
     {
-      "title": "🚀 🔥 ریپوی ترند GitHub — کتابخانه JavaScript مدل Solid برای رابط کاربری کتابخان",
-      "excerpt": "🚀 🔥 ریپوی ترند GitHub — کتابخانه JavaScript مدل Solid برای رابط کاربری کتابخانه Solid یک ابزار اعلامی، کارآمد و انعطاف‌پذیر برای ساخت رابط‌های کاربری است که با زبان TypeScript نو",
-      "url": "https://t.me/cybershelf/2728",
+      "title": "🚀 🚨 هشدار امنیتی — Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Lis",
+      "excerpt": "🚀 🚨 هشدار امنیتی — Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL A bot account belonging to Eclipse Adoptium pointed the marketplace d",
+      "url": "https://t.me/cybershelf/2758",
+      "imageUrl": "assets/images/telegram/cybershelf-2758.jpg",
+      "publishedAt": "2026-12-25T08:01:02+00:00"
+    },
+    {
+      "title": "🚀 🚨 هشدار امنیتی — Google Uncovers Linux Backdoor Hidden in Anacron Package Sh",
+      "excerpt": "🚀 🚨 هشدار امنیتی — Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian Cybersecurity researchers have disclosed details of a backdoor inserted",
+      "url": "https://t.me/cybershelf/2757",
+      "imageUrl": "assets/images/telegram/cybershelf-2757.jpg",
+      "publishedAt": "2026-12-25T08:01:00+00:00"
+    },
+    {
+      "title": "🚀 🔥 ریپوی ترند GitHub — مدیریت ربات‌های هوش مصنوعی باablyai/orca پروژه orca به",
+      "excerpt": "🚀 🔥 ریپوی ترند GitHub — مدیریت ربات‌های هوش مصنوعی باablyai/orca پروژه orca به کاربران اجازه می‌دهد تا ناوگانی از ربات‌ها را با اشتراک شخصی خود مانند Claude Code، Grok، Agy و Cod",
+      "url": "https://t.me/cybershelf/2756",
       "imageUrl": "//telegram.org/img/emoji/40/F09F9A80.png",
-      "publishedAt": "2026-12-24T07:01:04+00:00"
+      "publishedAt": "2026-12-25T07:01:03+00:00"
     },
     {
-      "title": "🚀 🔥 ریپوی ترند GitHub — پلتفرم استریم رویداد توزیع‌شده Apache Kafka پروژه Apac",
-      "excerpt": "🚀 🔥 ریپوی ترند GitHub — پلتفرم استریم رویداد توزیع‌شده Apache Kafka پروژه Apache Kafka یک پلتفرم توزیع‌شده برای استریم رویدادها است که با زبان Java توسعه یافته است. این ابزار در ",
-      "url": "https://t.me/cybershelf/2727",
+      "title": "🚀 🔥 ریپوی ترند GitHub — ابزار هوش مصنوعی earendil-works/pi پروژه pi یک کیت ابز",
+      "excerpt": "🚀 🔥 ریپوی ترند GitHub — ابزار هوش مصنوعی earendil-works/pi پروژه pi یک کیت ابزار عامل هوش مصنوعی است که شامل رابط برنامه کاربردی یکپارچه مدل‌های زبان بزرگ، حلقه عامل، رابط کاربری",
+      "url": "https://t.me/cybershelf/2755",
       "imageUrl": "//telegram.org/img/emoji/40/F09F9A80.png",
-      "publishedAt": "2026-12-24T07:01:01+00:00"
-    },
-    {
-      "title": "🚀 ⚡ خبر تکنولوژی — یادبودی برای کلینت ایستوود رسانه Ars Technica با مرور و معرف",
-      "excerpt": "🚀 ⚡ خبر تکنولوژی — یادبودی برای کلینت ایستوود رسانه Ars Technica با مرور و معرفی دوازده فیلم محبوب، ادای احترامی به این بازیگر و کارگردان بزرگ فقید داشته است. این مجموعه شامل آثار",
-      "url": "https://t.me/cybershelf/2726",
-      "imageUrl": "assets/images/telegram/cybershelf-2726.jpg",
-      "publishedAt": "2026-12-24T06:01:04+00:00"
-    },
-    {
-      "title": "🚀 ⚡ خبر تکنولوژی — پاسخگویی اسپیس‌اکس به کنگره درباره محدودیت‌های استارلینک در ",
-      "excerpt": "🚀 ⚡ خبر تکنولوژی — پاسخگویی اسپیس‌اکس به کنگره درباره محدودیت‌های استارلینک در اوکراین شرکت SpaceX جزئیاتی درباره محدودیت‌های اعمال شده بر ارتباطات پهپادهای اوکراینی از طریق Starl",
-      "url": "https://t.me/cybershelf/2725",
-      "imageUrl": "assets/images/telegram/cybershelf-2725.jpg",
-      "publishedAt": "2026-12-24T06:01:02+00:00"
+      "publishedAt": "2026-12-25T07:01:01+00:00"
     }
   ]
 }
