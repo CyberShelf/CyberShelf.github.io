@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-12-25T10:24:34.075Z",
+  "updatedAt": "2026-12-26T09:51:29.964Z",
   "source": "https://t.me/s/cybershelf",
   "posts": [
     {
-      "title": "🚀 💻 خبر برنامه‌نویسی — نسخه ۱.۱ کتابخانه Hardwood با قابلیت نویسنده موازی منتش",
-      "excerpt": "🚀 💻 خبر برنامه‌نویسی — نسخه ۱.۱ کتابخانه Hardwood با قابلیت نویسنده موازی منتشر شد کتابخانه Hardwood 1.1 برای Apache Parquet علاوه بر خواندن، امکان نوشتن چندنخه‌ای را به حافظه مح",
-      "url": "https://t.me/cybershelf/2760",
-      "imageUrl": "assets/images/telegram/cybershelf-2760.jpg",
-      "publishedAt": "2026-12-25T09:01:01+00:00"
+      "title": "🚀 💻 خبر برنامه‌نویسی — AWS Introduces Usage-Based EBS Storage and Multi-AZ Vol",
+      "excerpt": "🚀 💻 خبر برنامه‌نویسی — AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes AWS has introduced two new features for Amazon EBS: Adaptive Volumes (gp3a and io2a), which cha",
+      "url": "https://t.me/cybershelf/2782",
+      "imageUrl": "assets/images/telegram/cybershelf-2782.jpg",
+      "publishedAt": "2026-12-26T09:01:02+00:00"
     },
     {
-      "title": "🚀 🚨 هشدار امنیتی — iOS Certificate Flaw Could Let Nearby Attackers Force iPhon",
-      "excerpt": "🚀 🚨 هشدار امنیتی — iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap A certificate flaw in iOS let a nearby attacker pose as an iPh",
-      "url": "https://t.me/cybershelf/2759",
-      "imageUrl": "assets/images/telegram/cybershelf-2759.jpg",
-      "publishedAt": "2026-12-25T08:01:04+00:00"
+      "title": "🚀 🚨 هشدار امنیتی — سرقت اطلاعات بانکی بیش از ۳۲ هزار مشتری برند Supré توسط اسک",
+      "excerpt": "🚀 🚨 هشدار امنیتی — سرقت اطلاعات بانکی بیش از ۳۲ هزار مشتری برند Supré توسط اسکیمر WebRTC برند مد استرالیایی Supré اعلام کرد که اطلاعات کارت اعتباری بیش از ۳۲ هزار مشتری این شرکت ",
+      "url": "https://t.me/cybershelf/2781",
+      "imageUrl": "assets/images/telegram/cybershelf-2781.jpg",
+      "publishedAt": "2026-12-26T08:01:02+00:00"
     },
     {
-      "title": "🚀 🚨 هشدار امنیتی — Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Lis",
-      "excerpt": "🚀 🚨 هشدار امنیتی — Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL A bot account belonging to Eclipse Adoptium pointed the marketplace d",
-      "url": "https://t.me/cybershelf/2758",
-      "imageUrl": "assets/images/telegram/cybershelf-2758.jpg",
-      "publishedAt": "2026-12-25T08:01:02+00:00"
-    },
-    {
-      "title": "🚀 🚨 هشدار امنیتی — Google Uncovers Linux Backdoor Hidden in Anacron Package Sh",
-      "excerpt": "🚀 🚨 هشدار امنیتی — Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian Cybersecurity researchers have disclosed details of a backdoor inserted",
-      "url": "https://t.me/cybershelf/2757",
-      "imageUrl": "assets/images/telegram/cybershelf-2757.jpg",
-      "publishedAt": "2026-12-25T08:01:00+00:00"
-    },
-    {
-      "title": "🚀 🔥 ریپوی ترند GitHub — مدیریت ربات‌های هوش مصنوعی باablyai/orca پروژه orca به",
-      "excerpt": "🚀 🔥 ریپوی ترند GitHub — مدیریت ربات‌های هوش مصنوعی باablyai/orca پروژه orca به کاربران اجازه می‌دهد تا ناوگانی از ربات‌ها را با اشتراک شخصی خود مانند Claude Code، Grok، Agy و Cod",
-      "url": "https://t.me/cybershelf/2756",
+      "title": "🚀 🔥 ریپوی ترند GitHub — ابزار هوش مصنوعی ui-ux-pro-max-skill برای طراحی رابط ک",
+      "excerpt": "🚀 🔥 ریپوی ترند GitHub — ابزار هوش مصنوعی ui-ux-pro-max-skill برای طراحی رابط کاربری حرفه‌ای پروژه nextlevelbuilder/ui-ux-pro-max-skill یک مهارت هوش مصنوعی است که هوش طراحی را برا",
+      "url": "https://t.me/cybershelf/2780",
       "imageUrl": "//telegram.org/img/emoji/40/F09F9A80.png",
-      "publishedAt": "2026-12-25T07:01:03+00:00"
+      "publishedAt": "2026-12-26T07:01:01+00:00"
     },
     {
-      "title": "🚀 🔥 ریپوی ترند GitHub — ابزار هوش مصنوعی earendil-works/pi پروژه pi یک کیت ابز",
-      "excerpt": "🚀 🔥 ریپوی ترند GitHub — ابزار هوش مصنوعی earendil-works/pi پروژه pi یک کیت ابزار عامل هوش مصنوعی است که شامل رابط برنامه کاربردی یکپارچه مدل‌های زبان بزرگ، حلقه عامل، رابط کاربری",
-      "url": "https://t.me/cybershelf/2755",
+      "title": "🚀 🔥 ریپوی ترند GitHub — پلتفرم متن‌باز MLflow برای مدیریت و بهینه‌سازی مدل‌های",
+      "excerpt": "🚀 🔥 ریپوی ترند GitHub — پلتفرم متن‌باز MLflow برای مدیریت و بهینه‌سازی مدل‌های هوش مصنوعی پروژه mlflow/mlflow یک پلتفرم مهندسی هوش مصنوعی متن‌باز است که برای عامل‌ها، LLMها و مدل",
+      "url": "https://t.me/cybershelf/2779",
       "imageUrl": "//telegram.org/img/emoji/40/F09F9A80.png",
-      "publishedAt": "2026-12-25T07:01:01+00:00"
+      "publishedAt": "2026-12-26T07:01:00+00:00"
+    },
+    {
+      "title": "🚀 🔥 ریپوی ترند GitHub — alibaba/open-code-review Secure, fast, efficient, batt",
+      "excerpt": "🚀 🔥 ریپوی ترند GitHub — alibaba/open-code-review Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Ag",
+      "url": "https://t.me/cybershelf/2778",
+      "imageUrl": "//telegram.org/img/emoji/40/F09F9A80.png",
+      "publishedAt": "2026-12-26T03:01:01+00:00"
+    },
+    {
+      "title": "🚀 🔥 ریپوی ترند GitHub — google-gemini/demolab Skills, prompts, and scripts use",
+      "excerpt": "🚀 🔥 ریپوی ترند GitHub — google-gemini/demolab Skills, prompts, and scripts used to build and reproduce Gemini model demos زبان اصلی: JavaScript. رشد امروز: 870 ستاره. 🧩 زبان: Ja",
+      "url": "https://t.me/cybershelf/2777",
+      "imageUrl": "//telegram.org/img/emoji/40/F09F9A80.png",
+      "publishedAt": "2026-12-26T03:00:59+00:00"
     }
   ]
 }
