@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-12-26T09:51:29.964Z",
+  "updatedAt": "2026-12-27T10:11:25.456Z",
   "source": "https://t.me/s/cybershelf",
   "posts": [
     {
-      "title": "🚀 💻 خبر برنامه‌نویسی — AWS Introduces Usage-Based EBS Storage and Multi-AZ Vol",
-      "excerpt": "🚀 💻 خبر برنامه‌نویسی — AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes AWS has introduced two new features for Amazon EBS: Adaptive Volumes (gp3a and io2a), which cha",
-      "url": "https://t.me/cybershelf/2782",
-      "imageUrl": "assets/images/telegram/cybershelf-2782.jpg",
-      "publishedAt": "2026-12-26T09:01:02+00:00"
-    },
-    {
-      "title": "🚀 🚨 هشدار امنیتی — سرقت اطلاعات بانکی بیش از ۳۲ هزار مشتری برند Supré توسط اسک",
-      "excerpt": "🚀 🚨 هشدار امنیتی — سرقت اطلاعات بانکی بیش از ۳۲ هزار مشتری برند Supré توسط اسکیمر WebRTC برند مد استرالیایی Supré اعلام کرد که اطلاعات کارت اعتباری بیش از ۳۲ هزار مشتری این شرکت ",
-      "url": "https://t.me/cybershelf/2781",
-      "imageUrl": "assets/images/telegram/cybershelf-2781.jpg",
-      "publishedAt": "2026-12-26T08:01:02+00:00"
-    },
-    {
-      "title": "🚀 🔥 ریپوی ترند GitHub — ابزار هوش مصنوعی ui-ux-pro-max-skill برای طراحی رابط ک",
-      "excerpt": "🚀 🔥 ریپوی ترند GitHub — ابزار هوش مصنوعی ui-ux-pro-max-skill برای طراحی رابط کاربری حرفه‌ای پروژه nextlevelbuilder/ui-ux-pro-max-skill یک مهارت هوش مصنوعی است که هوش طراحی را برا",
-      "url": "https://t.me/cybershelf/2780",
+      "title": "🚀 🔥 ریپوی ترند GitHub — مخزن claude-code-action متعلق به Anthropic این پروژه ی",
+      "excerpt": "🚀 🔥 ریپوی ترند GitHub — مخزن claude-code-action متعلق به Anthropic این پروژه یکی از مخزن‌های ترند روز در گیت‌هاب است که با زبان TypeScript توسعه یافته است. ابزار مذکور توانسته تو",
+      "url": "https://t.me/cybershelf/2799",
       "imageUrl": "//telegram.org/img/emoji/40/F09F9A80.png",
-      "publishedAt": "2026-12-26T07:01:01+00:00"
+      "publishedAt": "2026-12-27T07:01:03+00:00"
     },
     {
-      "title": "🚀 🔥 ریپوی ترند GitHub — پلتفرم متن‌باز MLflow برای مدیریت و بهینه‌سازی مدل‌های",
-      "excerpt": "🚀 🔥 ریپوی ترند GitHub — پلتفرم متن‌باز MLflow برای مدیریت و بهینه‌سازی مدل‌های هوش مصنوعی پروژه mlflow/mlflow یک پلتفرم مهندسی هوش مصنوعی متن‌باز است که برای عامل‌ها، LLMها و مدل",
-      "url": "https://t.me/cybershelf/2779",
+      "title": "🚀 🔥 ریپوی ترند GitHub — ابزار reverse-api-engineer برای مهندسی معکوس وب‌سایت‌ه",
+      "excerpt": "🚀 🔥 ریپوی ترند GitHub — ابزار reverse-api-engineer برای مهندسی معکوس وب‌سایت‌ها این پروژه به توسعه‌دهندگان اجازه می‌دهد تا هر وب‌سایتی را به یک API client تایپ‌شده تبدیل کنند. اب",
+      "url": "https://t.me/cybershelf/2798",
       "imageUrl": "//telegram.org/img/emoji/40/F09F9A80.png",
-      "publishedAt": "2026-12-26T07:01:00+00:00"
+      "publishedAt": "2026-12-27T07:01:01+00:00"
     },
     {
-      "title": "🚀 🔥 ریپوی ترند GitHub — alibaba/open-code-review Secure, fast, efficient, batt",
-      "excerpt": "🚀 🔥 ریپوی ترند GitHub — alibaba/open-code-review Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Ag",
-      "url": "https://t.me/cybershelf/2778",
+      "title": "🚀 🔥 ریپوی ترند GitHub — ابزارهای تحقیق در عملیات Google OR-Tools پروژه google/",
+      "excerpt": "🚀 🔥 ریپوی ترند GitHub — ابزارهای تحقیق در عملیات Google OR-Tools پروژه google/or-Tools مجموعه‌ای از ابزارهای تحقیق در عملیات توسعه‌یافته توسط Google است. این ابزارها برای حل مسائ",
+      "url": "https://t.me/cybershelf/2797",
       "imageUrl": "//telegram.org/img/emoji/40/F09F9A80.png",
-      "publishedAt": "2026-12-26T03:01:01+00:00"
+      "publishedAt": "2026-12-27T03:01:04+00:00"
     },
     {
-      "title": "🚀 🔥 ریپوی ترند GitHub — google-gemini/demolab Skills, prompts, and scripts use",
-      "excerpt": "🚀 🔥 ریپوی ترند GitHub — google-gemini/demolab Skills, prompts, and scripts used to build and reproduce Gemini model demos زبان اصلی: JavaScript. رشد امروز: 870 ستاره. 🧩 زبان: Ja",
-      "url": "https://t.me/cybershelf/2777",
+      "title": "🚀 🔥 ریپوی ترند GitHub — هوش مصنوعی UI/UX Pro Max Skill برای طراحی حرفه‌ای پروژ",
+      "excerpt": "🚀 🔥 ریپوی ترند GitHub — هوش مصنوعی UI/UX Pro Max Skill برای طراحی حرفه‌ای پروژه nextlevelbuilder/ui-ux-pro-max-skill یک مهارت هوش مصنوعی است که هوش طراحی لازم برای ساخت رابط کارب",
+      "url": "https://t.me/cybershelf/2796",
       "imageUrl": "//telegram.org/img/emoji/40/F09F9A80.png",
-      "publishedAt": "2026-12-26T03:00:59+00:00"
+      "publishedAt": "2026-12-27T03:01:02+00:00"
+    },
+    {
+      "title": "🚀 💻 خبر برنامه‌نویسی — نقش نوع‌داده‌های ایستا در عملکرد عوامل هوش مصنوعی شرکت ",
+      "excerpt": "🚀 💻 خبر برنامه‌نویسی — نقش نوع‌داده‌های ایستا در عملکرد عوامل هوش مصنوعی شرکت Evil Martians نتایج یک مطالعه تجربی را منتشر کرده است که نشان می‌دهد استفاده از نوع‌داده‌های ایستا م",
+      "url": "https://t.me/cybershelf/2795",
+      "imageUrl": "assets/images/telegram/cybershelf-2795.jpg",
+      "publishedAt": "2026-12-27T01:01:01+00:00"
+    },
+    {
+      "title": "🚀 🔥 ریپوی ترند GitHub — 0x0funky/agent-sprite-forge Agent skills that turn a r",
+      "excerpt": "🚀 🔥 ریپوی ترند GitHub — 0x0funky/agent-sprite-forge Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser. ز",
+      "url": "https://t.me/cybershelf/2794",
+      "imageUrl": "//telegram.org/img/emoji/40/F09F9A80.png",
+      "publishedAt": "2026-12-26T23:01:03+00:00"
     }
   ]
 }
