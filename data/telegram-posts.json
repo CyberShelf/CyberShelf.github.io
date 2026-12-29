@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-12-28T11:20:39.841Z",
+  "updatedAt": "2026-12-29T10:53:14.532Z",
   "source": "https://t.me/s/cybershelf",
   "posts": [
     {
-      "title": "🚀 🔥 ریپوی ترند GitHub — thisnick/agent-wechat Open source WeChat client altern",
-      "excerpt": "🚀 🔥 ریپوی ترند GitHub — thisnick/agent-wechat Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端 زبان اصلی: Rust. رشد امروز: 1,183 ستاره",
-      "url": "https://t.me/cybershelf/2820",
+      "title": "🚀 🚨 هشدار امنیتی — انتشار اصلاحیه اضطراری PaperCut برای مقابله با زنجیره آسیب‌",
+      "excerpt": "🚀 🚨 هشدار امنیتی — انتشار اصلاحیه اضطراری PaperCut برای مقابله با زنجیره آسیب‌پذیری‌ها شرکت PaperCut به‌روزرسانی‌های امنیتی فوری را برای نرم‌افزارهای مدیریت چاپ NG و MF منتشر کرد",
+      "url": "https://t.me/cybershelf/2851",
+      "imageUrl": "assets/images/telegram/cybershelf-2851.jpg",
+      "publishedAt": "2026-12-29T08:01:05+00:00"
+    },
+    {
+      "title": "🚀 🚨 هشدار امنیتی — تغییر رویکرد حملات سایبری با استفاده از هوش مصنوعی خودکار م",
+      "excerpt": "🚀 🚨 هشدار امنیتی — تغییر رویکرد حملات سایبری با استفاده از هوش مصنوعی خودکار مهاجمان با واگذاری اهداف کلی به هوش مصنوعی، کمپین‌های نفوذ خودکار را اجرا می‌کنند که قادر به شناسایی ",
+      "url": "https://t.me/cybershelf/2850",
+      "imageUrl": "assets/images/telegram/cybershelf-2850.jpg",
+      "publishedAt": "2026-12-29T08:01:03+00:00"
+    },
+    {
+      "title": "🚀 🚨 هشدار امنیتی — نفوذ هکرها به Ansible Galaxy و سرقت توکن‌های GitHub شرکت ام",
+      "excerpt": "🚀 🚨 هشدار امنیتی — نفوذ هکرها به Ansible Galaxy و سرقت توکن‌های GitHub شرکت امنیتی StepSecurity اعلام کرد که مهاجمان موفق شدند به پلتفرم Ansible Galaxy نفوذ کرده و کالکشن‌های آلو",
+      "url": "https://t.me/cybershelf/2849",
+      "imageUrl": "assets/images/telegram/cybershelf-2849.jpg",
+      "publishedAt": "2026-12-29T08:01:01+00:00"
+    },
+    {
+      "title": "🚀 🔥 ریپوی ترند GitHub — lusor-ai/lusor Bring agents to mobile. Deploy real iPh",
+      "excerpt": "🚀 🔥 ریپوی ترند GitHub — lusor-ai/lusor Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. زبان اصلی: TypeScript. رشد امروز: 920 ستاره. 🧩 زبان",
+      "url": "https://t.me/cybershelf/2848",
       "imageUrl": "//telegram.org/img/emoji/40/F09F9A80.png",
-      "publishedAt": "2026-12-28T11:01:06+00:00"
+      "publishedAt": "2026-12-29T07:01:01+00:00"
     },
     {
-      "title": "🚀 💻 خبر برنامه‌نویسی — استفاده از هوش مصنوعی برای اثبات قضایای ریاضی و بررسی ک",
-      "excerpt": "🚀 💻 خبر برنامه‌نویسی — استفاده از هوش مصنوعی برای اثبات قضایای ریاضی و بررسی کدهای بحرانی لونت آلپوگه گزارش داده است که با استفاده از مدل Claude شرکت Anthropic موفق به تولید یک ا",
-      "url": "https://t.me/cybershelf/2819",
-      "imageUrl": "assets/images/telegram/cybershelf-2819.jpg",
-      "publishedAt": "2026-12-28T09:01:04+00:00"
-    },
-    {
-      "title": "🚀 🚨 هشدار امنیتی — نفوذ به محیط‌های آزمایشی Mistral AI و افشای کدهای مشتریان ش",
-      "excerpt": "🚀 🚨 هشدار امنیتی — نفوذ به محیط‌های آزمایشی Mistral AI و افشای کدهای مشتریان شرکت فرانسوی Mistral AI به مشتریان آسیب‌دیده اعلام کرد که یک فرد ناشناس در ماه نوامبر به تعدادی از مح",
-      "url": "https://t.me/cybershelf/2818",
-      "imageUrl": "assets/images/telegram/cybershelf-2818.jpg",
-      "publishedAt": "2026-12-28T08:01:06+00:00"
-    },
-    {
-      "title": "🚀 🚨 هشدار امنیتی — آسیب‌پذیری بحرانی Apache ActiveMQ امکان اجرای کد از راه دور",
-      "excerpt": "🚀 🚨 هشدار امنیتی — آسیب‌پذیری بحرانی Apache ActiveMQ امکان اجرای کد از راه دور را فراهم می‌کند یک نقص امنیتی بحرانی در پیام‌رسان Apache ActiveMQ Classic به مهاجمان بدون احراز هوی",
-      "url": "https://t.me/cybershelf/2817",
-      "imageUrl": "assets/images/telegram/cybershelf-2817.jpg",
-      "publishedAt": "2026-12-28T08:01:04+00:00"
-    },
-    {
-      "title": "🚀 🚨 هشدار امنیتی — آفلاین شدن پلتفرم HaloPSA پس از انتشار اکسپلویت بدون نیاز ب",
-      "excerpt": "🚀 🚨 هشدار امنیتی — آفلاین شدن پلتفرم HaloPSA پس از انتشار اکسپلویت بدون نیاز به ورود پلتفرم ابری HaloPSA پس از انتشار عمومی یک زنجیره اکسپلویت و کد اثبات مفهوم، تمام سرویس‌های خو",
-      "url": "https://t.me/cybershelf/2816",
-      "imageUrl": "assets/images/telegram/cybershelf-2816.jpg",
-      "publishedAt": "2026-12-28T08:01:02+00:00"
-    },
-    {
-      "title": "🚀 🔥 ریپوی ترند GitHub — ابزار تبدیل اسناد MinerU پروژه opendatalab/MinerU اسنا",
-      "excerpt": "🚀 🔥 ریپوی ترند GitHub — ابزار تبدیل اسناد MinerU پروژه opendatalab/MinerU اسناد پیچیده مانند PDF و فایل های Office را به فرمت های Markdown یا JSON قابل استفاده برای مدل های LLM ت",
-      "url": "https://t.me/cybershelf/2815",
+      "title": "🚀 🔥 ریپوی ترند GitHub — NVIDIA/warp A Python framework for GPU-accelerated sim",
+      "excerpt": "🚀 🔥 ریپوی ترند GitHub — NVIDIA/warp A Python framework for GPU-accelerated simulation, robotics, and machine learning. زبان اصلی: Python. رشد امروز: 680 ستاره. 🧩 زبان: Python ⭐ ",
+      "url": "https://t.me/cybershelf/2847",
       "imageUrl": "//telegram.org/img/emoji/40/F09F9A80.png",
-      "publishedAt": "2026-12-28T07:01:03+00:00"
+      "publishedAt": "2026-12-29T07:00:59+00:00"
+    },
+    {
+      "title": "🚀 🚨 هشدار امنیتی — mailcow Warns of Attacks Targeting SOGo Flaw That Can Expos",
+      "excerpt": "🚀 🚨 هشدار امنیتی — mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server Attackers are exploiting a flaw in SOGo, the webmail and calendar servic",
+      "url": "https://t.me/cybershelf/2846",
+      "imageUrl": "assets/images/telegram/cybershelf-2846.jpg",
+      "publishedAt": "2026-12-29T04:01:01+00:00"
     }
   ]
 }
