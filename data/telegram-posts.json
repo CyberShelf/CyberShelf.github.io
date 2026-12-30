@@ -1,48 +1,48 @@
 {
-  "updatedAt": "2026-12-29T10:53:14.532Z",
+  "updatedAt": "2026-12-30T10:39:55.000Z",
   "source": "https://t.me/s/cybershelf",
   "posts": [
     {
-      "title": "🚀 🚨 هشدار امنیتی — انتشار اصلاحیه اضطراری PaperCut برای مقابله با زنجیره آسیب‌",
-      "excerpt": "🚀 🚨 هشدار امنیتی — انتشار اصلاحیه اضطراری PaperCut برای مقابله با زنجیره آسیب‌پذیری‌ها شرکت PaperCut به‌روزرسانی‌های امنیتی فوری را برای نرم‌افزارهای مدیریت چاپ NG و MF منتشر کرد",
-      "url": "https://t.me/cybershelf/2851",
-      "imageUrl": "assets/images/telegram/cybershelf-2851.jpg",
-      "publishedAt": "2026-12-29T08:01:05+00:00"
+      "title": "🚀 🚨 هشدار امنیتی — افزودن چهار آسیب‌پذیری فعال به فهرست KEV آژانس CISA آژانس ا",
+      "excerpt": "🚀 🚨 هشدار امنیتی — افزودن چهار آسیب‌پذیری فعال به فهرست KEV آژانس CISA آژانس امنیت سایبری و زیرساخت ایالات متحده (CISA) چهار آسیب‌پذیری جدید را به فهرست آسیب‌پذیری‌های شناخته شده",
+      "url": "https://t.me/cybershelf/2881",
+      "imageUrl": "assets/images/telegram/cybershelf-2881.jpg",
+      "publishedAt": "2026-12-30T08:01:13+00:00"
     },
     {
-      "title": "🚀 🚨 هشدار امنیتی — تغییر رویکرد حملات سایبری با استفاده از هوش مصنوعی خودکار م",
-      "excerpt": "🚀 🚨 هشدار امنیتی — تغییر رویکرد حملات سایبری با استفاده از هوش مصنوعی خودکار مهاجمان با واگذاری اهداف کلی به هوش مصنوعی، کمپین‌های نفوذ خودکار را اجرا می‌کنند که قادر به شناسایی ",
-      "url": "https://t.me/cybershelf/2850",
-      "imageUrl": "assets/images/telegram/cybershelf-2850.jpg",
-      "publishedAt": "2026-12-29T08:01:03+00:00"
-    },
-    {
-      "title": "🚀 🚨 هشدار امنیتی — نفوذ هکرها به Ansible Galaxy و سرقت توکن‌های GitHub شرکت ام",
-      "excerpt": "🚀 🚨 هشدار امنیتی — نفوذ هکرها به Ansible Galaxy و سرقت توکن‌های GitHub شرکت امنیتی StepSecurity اعلام کرد که مهاجمان موفق شدند به پلتفرم Ansible Galaxy نفوذ کرده و کالکشن‌های آلو",
-      "url": "https://t.me/cybershelf/2849",
-      "imageUrl": "assets/images/telegram/cybershelf-2849.jpg",
-      "publishedAt": "2026-12-29T08:01:01+00:00"
-    },
-    {
-      "title": "🚀 🔥 ریپوی ترند GitHub — lusor-ai/lusor Bring agents to mobile. Deploy real iPh",
-      "excerpt": "🚀 🔥 ریپوی ترند GitHub — lusor-ai/lusor Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale. زبان اصلی: TypeScript. رشد امروز: 920 ستاره. 🧩 زبان",
-      "url": "https://t.me/cybershelf/2848",
+      "title": "🚀 🔥 ریپوی ترند GitHub — موتور بازیابی اطلاعات و زیرساخت متنی RAGFlow پروژه rag",
+      "excerpt": "🚀 🔥 ریپوی ترند GitHub — موتور بازیابی اطلاعات و زیرساخت متنی RAGFlow پروژه ragflow یک پایگاه داده ایجنت‌محور و موتور بازیابی اطلاعات افزوده یا همان RAG است. این ابزار به مرور به ",
+      "url": "https://t.me/cybershelf/2880",
       "imageUrl": "//telegram.org/img/emoji/40/F09F9A80.png",
-      "publishedAt": "2026-12-29T07:01:01+00:00"
+      "publishedAt": "2026-12-30T07:01:05+00:00"
     },
     {
-      "title": "🚀 🔥 ریپوی ترند GitHub — NVIDIA/warp A Python framework for GPU-accelerated sim",
-      "excerpt": "🚀 🔥 ریپوی ترند GitHub — NVIDIA/warp A Python framework for GPU-accelerated simulation, robotics, and machine learning. زبان اصلی: Python. رشد امروز: 680 ستاره. 🧩 زبان: Python ⭐ ",
-      "url": "https://t.me/cybershelf/2847",
+      "title": "🚀 🔥 ریپوی ترند GitHub — موتور رندرینگ هوش مصنوعی با ابزار Render Anything Engi",
+      "excerpt": "🚀 🔥 ریپوی ترند GitHub — موتور رندرینگ هوش مصنوعی با ابزار Render Anything Engine پروژه raea یک موتور رندرینگ مبتنی بر TypeScript است که به هوش مصنوعی اجازه می‌دهد ویدیو، موشن گرا",
+      "url": "https://t.me/cybershelf/2879",
       "imageUrl": "//telegram.org/img/emoji/40/F09F9A80.png",
-      "publishedAt": "2026-12-29T07:00:59+00:00"
+      "publishedAt": "2026-12-30T07:01:02+00:00"
     },
     {
-      "title": "🚀 🚨 هشدار امنیتی — mailcow Warns of Attacks Targeting SOGo Flaw That Can Expos",
-      "excerpt": "🚀 🚨 هشدار امنیتی — mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server Attackers are exploiting a flaw in SOGo, the webmail and calendar servic",
-      "url": "https://t.me/cybershelf/2846",
-      "imageUrl": "assets/images/telegram/cybershelf-2846.jpg",
-      "publishedAt": "2026-12-29T04:01:01+00:00"
+      "title": "🚀 🚨 هشدار امنیتی — نفوذ به بنیاد نرم‌افزاری Apache از طریق نسخه نمایشی Apache ",
+      "excerpt": "🚀 🚨 هشدار امنیتی — نفوذ به بنیاد نرم‌افزاری Apache از طریق نسخه نمایشی Apache Syncope بنیاد نرم‌افزاری Apache در اطلاعیه امنیتی خود اعلام کرد که یک مهاجم موفق به دسترسی به برخی س",
+      "url": "https://t.me/cybershelf/2878",
+      "imageUrl": "assets/images/telegram/cybershelf-2878.jpg",
+      "publishedAt": "2026-12-30T04:01:01+00:00"
+    },
+    {
+      "title": "🚀 🔥 ریپوی ترند GitHub — پروژه agent-wechat؛ جایگزین متن‌باز کلاینت WeChat پروژ",
+      "excerpt": "🚀 🔥 ریپوی ترند GitHub — پروژه agent-wechat؛ جایگزین متن‌باز کلاینت WeChat پروژه agent-wechat یک جایگزین متن‌باز برای کلاینت WeChat است که از دسکتاپ، خط فرمان، API و ایجنت‌های هوش",
+      "url": "https://t.me/cybershelf/2877",
+      "imageUrl": "//telegram.org/img/emoji/40/F09F9A80.png",
+      "publishedAt": "2026-12-30T03:01:03+00:00"
+    },
+    {
+      "title": "🚀 🔥 ریپوی ترند GitHub — پروژه Horizon؛ رادار شخصی اخبار با هوش مصنوعی پروژه Ho",
+      "excerpt": "🚀 🔥 ریپوی ترند GitHub — پروژه Horizon؛ رادار شخصی اخبار با هوش مصنوعی پروژه Horizon یک رادار شخصی مبتنی بر هوش مصنوعی برای دریافت اخبار است که با هدف کاهش اطلاعات اضافه و افزایش ",
+      "url": "https://t.me/cybershelf/2876",
+      "imageUrl": "//telegram.org/img/emoji/40/F09F9A80.png",
+      "publishedAt": "2026-12-30T03:01:02+00:00"
     }
   ]
 }
